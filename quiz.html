@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Quiz App</title>
+
+<style>
+
+body{
+font-family:Arial;
+background:#222;
+color:white;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.container{
+background:#333;
+padding:20px;
+border-radius:10px;
+width:300px;
+}
+
+button{
+margin-top:10px;
+width:100%;
+padding:10px;
+background:cyan;
+border:none;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2 id="question">2 + 2 = ?</h2>
+
+<button onclick="checkAnswer(3)">3</button>
+<button onclick="checkAnswer(4)">4</button>
+<button onclick="checkAnswer(5)">5</button>
+
+<h3 id="result"></h3>
+
+</div>
+
+<script>
+
+function checkAnswer(answer){
+
+if(answer==4){
+document.getElementById("result").innerHTML="Correct!";
+}
+else{
+document.getElementById("result").innerHTML="Wrong!";
+}
+
+}
+
+</script>
+
+</body>
+</html>
